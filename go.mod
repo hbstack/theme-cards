@@ -1,6 +1,6 @@
 module github.com/hbstack/theme-cards
 
-go 1.19
+go 1.23.4
 
 require (
 	github.com/gohugoio/hugo-mod-bootstrap-scss/v5 v5.20300.20800 // indirect
@@ -21,7 +21,7 @@ require (
 	github.com/hugomods/icons/vendors/simple-icons v1.1.1 // indirect
 	github.com/hugomods/images v0.12.3 // indirect
 	github.com/hugomods/seo/modules/base v0.1.3 // indirect
-	github.com/hugomods/simple-icons v13.21.0+incompatible // indirect
+	github.com/hugomods/simple-icons/v14 v14.0.1 // indirect
 	github.com/twbs/bootstrap v5.3.8+incompatible // indirect
 	github.com/twbs/icons v1.13.2 // indirect
 )
